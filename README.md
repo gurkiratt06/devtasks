@@ -13,6 +13,13 @@ A high-performance, minimalist engineering command center designed for developer
 Experience DevTasks live at: **[https://dev-tasks-beta.vercel.app/](https://dev-tasks-beta.vercel.app/)**
 
 ---
+## Table of Contents
+- Features
+- Tech Stack
+- Installation 
+- Quick Start
+- Contributing
+- License
 
 ## ✨ Features
 
